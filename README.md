@@ -46,6 +46,7 @@ Sijil Pelajaran Malaysia (SPM)
 
 - **Email:** zaimhakimee.06@gmail.com
 - **LinkedIn:** [linkedin.com/in/zaimhakimee](https://linkedin.com/in/zaimhakimee)
+- **Phone:** +60 11-1088 2436
 
 ---
 
